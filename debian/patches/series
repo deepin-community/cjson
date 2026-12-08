@@ -1,2 +1,7 @@
-0001-allocate-memory-for-the-temporary-buffer.patch
-CVE-2025-57052.patch-
+0001-make-compatible-with-cmake-4.0.patch
+0002-CVE-2026-16554.patch
+0003-CVE-2026-29036.patch
+0004-CVE-2026-67215.patch
+0005-CVE-2026-67216.patch
+0006-CVE-2026-67217.patch
+0007-CVE-2026-87933.patch

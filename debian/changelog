@@ -1,15 +1,43 @@
-cjson (1.7.18-3.1deepin2) unstable; urgency=medium
+cjson (1.7.19-4) unstable; urgency=medium
 
-  * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
+  * Add patch for CVE-2026-87933 (Closes: #1149958)
 
- -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 10:05:31 +0800
+ -- Maytham Alsudany <maytham@debian.org>  Thu, 26 Nov 2026 16:18:16 +0800
 
-cjson (1.7.18-3.1deepin1) unstable; urgency=medium
+cjson (1.7.19-3) unstable; urgency=medium
 
-  * Apply patch from Moritz Mühlenhoff:
-    + CVE-2025-57052 (Closes: #1114757)
+  * Add patch for CVE-2026-16554 (Closes: #1143047)
+  * Add patch for CVE-2026-29036 (Closes: #1146718)
+  * Add patch for CVE-2026-67215 (Closes: #1143048)
+  * Add patch for CVE-2026-67216 (Closes: #1143048)
+  * Add patch for CVE-2026-67217 (Closes: #1143048)
+  * Bump Standards-Version to 4.7.4
+  * Drop Rules-Requires-Root: no
+  * Bump debhelper-compat to 14, drop subst vars
 
- -- Tianyu Chen <sweetyfish@deepin.org>  Mon, 15 Sep 2025 17:18:55 +0800
+ -- Maytham Alsudany <maytham@debian.org>  Thu, 26 Nov 2026 15:55:18 +0800
+
+cjson (1.7.19-2) unstable; urgency=medium
+
+  * Update autopkgtest patch to ensure compatibility with CMake 4.0
+    (Closes: #1125518)
+
+ -- Maytham Alsudany <maytham@debian.org>  Thu, 15 Jan 2026 19:08:04 +0800
+
+cjson (1.7.19-1) unstable; urgency=medium
+
+  * New upstream version 1.7.19 (Closes: #1123602)
+  * Update patches
+  * Bump Standards-Version to 4.7.3
+
+ -- Maytham Alsudany <maytham@debian.org>  Thu, 08 Jan 2026 17:10:58 +0800
+
+cjson (1.7.18-4) unstable; urgency=medium
+
+  * Patch to make compatible with CMake 4.0 (Closes: #1112781)
+  * Update my maintenance address
+
+ -- Maytham Alsudany <maytham@debian.org>  Sat, 18 Oct 2025 09:55:00 +0800
 
 cjson (1.7.18-3.1) unstable; urgency=medium
 
