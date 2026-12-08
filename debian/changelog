@@ -1,3 +1,13 @@
+cjson (1.7.19-4deepin1) unstable; urgency=medium
+
+  * Lower debhelper-compat to 13 for the deepin build environment
+    - debhelper 13.24 in deepin 25 does not provide
+      debhelper-compat (= 14)
+    - Restore ${misc:Depends} and ${shlibs:Depends} substvars dropped by
+      the compat 14 packaging, so libcjson1 keeps its libc6 dependency
+
+ -- lichenggang <lichenggang@uniontech.com>  Tue, 08 Dec 2026 19:59:40 +0800
+
 cjson (1.7.19-4) unstable; urgency=medium
 
   * Add patch for CVE-2026-87933 (Closes: #1149958)
